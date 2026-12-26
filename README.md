@@ -4,13 +4,15 @@ A turn-based artillery game for 2 to 4 players that runs in a phone or desktop b
 
 ## Play with friends
 
-1. Tap **INVITE FRIENDS** and send the link.
+1. Tap **MULTIPLAYER**, then **INVITE**, and send the link.
 2. Friends open the link and land in your lobby. There is no code or account.
-3. You are the host: pick the world and CPU level, then tap **BATTLE!**
+3. You are the host: pick the world, then tap **BATTLE!** Turn bots on to fill the empty seats.
 
-Empty seats are played by the CPU. If someone drops out, the CPU takes over until they come back. If the host leaves, the match ends.
+If someone drops out, a bot takes over until they come back. If the host leaves, the match ends.
 
-You can also play the CPU, share one device, or work through the campaign.
+## Play solo
+
+**QUICK GAME** drops you straight into a match against three bots. Tap a pilot on the title screen to choose who you play as. There is also an eight-fight campaign, and you can share one phone from the Multiplayer screen.
 
 ## Controls
 
